@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">SILVERWING-QX-AVIATION architecture overview</title><desc id="desc">MPI process discovery · Qiskit Aer workload</desc>
+<rect width="1200" height="520" fill="#f8f8f6"/>
+<path d="M0 0H1200" stroke="#111" stroke-width="8"/>
+<text x="42" y="70" font-family="Georgia,serif" font-size="44" font-weight="bold" fill="#111">SILVERWING-QX-AVIATION</text>
+<text x="44" y="112" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#666">MPI PROCESS DISCOVERY · QISKIT AER WORKLOAD</text>
+<path d="M40 137H1160" stroke="#999" stroke-width="1"/>
+
+<rect x="40" y="170" width="205" height="150" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="40" y="170" width="205" height="8" fill="#111"/>
+<text x="57" y="220" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.2" fill="#666">STEP 01</text>
+<text x="142.5" y="277.95" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="800" letter-spacing=".25" fill="#111"><tspan x="142.5" dy="0">MPI LAUNCH</tspan></text>
+<path d="M248 245h22m-7 -7 7 7 -7 7" stroke="#0645ad" stroke-width="3" fill="none"/>
+<rect x="273" y="170" width="205" height="150" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="273" y="170" width="205" height="8" fill="#111"/>
+<text x="290" y="220" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.2" fill="#666">STEP 02</text>
+<text x="375.5" y="268.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="800" letter-spacing=".25" fill="#111"><tspan x="375.5" dy="0">RANK / HOST</tspan><tspan x="375.5" dy="18.75">DISCOVERY</tspan></text>
+<path d="M481 245h22m-7 -7 7 7 -7 7" stroke="#0645ad" stroke-width="3" fill="none"/>
+<rect x="506" y="170" width="205" height="150" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="506" y="170" width="205" height="8" fill="#0645ad"/>
+<text x="523" y="220" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.2" fill="#666">STEP 03</text>
+<text x="608.5" y="277.95" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="800" letter-spacing=".25" fill="#111"><tspan x="608.5" dy="0">AER STATEVECTOR</tspan></text>
+<path d="M714 245h22m-7 -7 7 7 -7 7" stroke="#0645ad" stroke-width="3" fill="none"/>
+<rect x="739" y="170" width="205" height="150" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="739" y="170" width="205" height="8" fill="#111"/>
+<text x="756" y="220" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.2" fill="#666">STEP 04</text>
+<text x="841.5" y="277.95" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="800" letter-spacing=".25" fill="#111"><tspan x="841.5" dy="0">QUANTUM VOLUME</tspan></text>
+<path d="M947 245h22m-7 -7 7 7 -7 7" stroke="#0645ad" stroke-width="3" fill="none"/>
+<rect x="972" y="170" width="205" height="150" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="972" y="170" width="205" height="8" fill="#111"/>
+<text x="989" y="220" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.2" fill="#666">STEP 05</text>
+<text x="1074.5" y="268.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="800" letter-spacing=".25" fill="#111"><tspan x="1074.5" dy="0">EXECUTION</tspan><tspan x="1074.5" dy="18.75">METADATA</tspan></text>
+<text x="44" y="405" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#333">A system view — implementation details are documented on the project page.</text>
+<path d="M40 445H1160" stroke="#111" stroke-width="1"/>
+<text x="44" y="478" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#777">ASHWATH RAJ · ENGINEERING PORTFOLIO</text>
+</svg>

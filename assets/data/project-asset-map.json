@@ -1,0 +1,103 @@
+{
+  "description": "Original GitHub project image files cached byte-for-byte; no image transformations applied.",
+  "downloaded": 15,
+  "failed": [
+    {
+      "url": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/classical_portfolio_objectives.png",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/penalty_sensitivity.png",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/processor_topologies.png",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/qaoa_distribution_processor_a_noisy.png",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/qaoa_distribution_processor_b_noisy.png",
+      "reason": "HTTP Error 404: Not Found"
+    }
+  ],
+  "assets": [
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/GLYPHX-Java/main/Dataset/GLYVEX/ml/demo_retrain/evaluation/accuracy_curve.png",
+      "local_path": "assets/project-media/GLYPHX-Java/Dataset/GLYVEX/ml/demo_retrain/evaluation/accuracy_curve.png",
+      "bytes": 61823
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/GLYPHX-Java/main/Dataset/GLYVEX/ml/demo_retrain/evaluation/loss_curve.png",
+      "local_path": "assets/project-media/GLYPHX-Java/Dataset/GLYVEX/ml/demo_retrain/evaluation/loss_curve.png",
+      "bytes": 58576
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/GLYPHX-Java/main/Dataset/GLYVEX/ml/demo_retrain/evaluation/macro_f1_curve.png",
+      "local_path": "assets/project-media/GLYPHX-Java/Dataset/GLYVEX/ml/demo_retrain/evaluation/macro_f1_curve.png",
+      "bytes": 61888
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/GLYPHX-Java/main/Dataset/GLYVEX/ml/evaluation/confusion_matrix.png",
+      "local_path": "assets/project-media/GLYPHX-Java/Dataset/GLYVEX/ml/evaluation/confusion_matrix.png",
+      "bytes": 158978
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/GLYPHX-Java/main/Dataset/GLYVEX/ml/evaluation/confusion_matrix_normalized.png",
+      "local_path": "assets/project-media/GLYPHX-Java/Dataset/GLYVEX/ml/evaluation/confusion_matrix_normalized.png",
+      "bytes": 158781
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/GLYPHX-Java/main/Dataset/GLYVEX/ml/evaluation/misclassified_examples.png",
+      "local_path": "assets/project-media/GLYPHX-Java/Dataset/GLYVEX/ml/evaluation/misclassified_examples.png",
+      "bytes": 55259
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/LARA-Lattice-Agentic-Runtime-Accelerator-/main/references/provided-visual-reference.png",
+      "local_path": "assets/project-media/LARA-Lattice-Agentic-Runtime-Accelerator-/references/provided-visual-reference.png",
+      "bytes": 188278
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Riptide-Rag-Systems/main/assets/readme/architecture.png",
+      "local_path": "assets/project-media/Riptide-Rag-Systems/assets/readme/architecture.png",
+      "bytes": 205370
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Riptide-Rag-Systems/main/assets/readme/attack.png",
+      "local_path": "assets/project-media/Riptide-Rag-Systems/assets/readme/attack.png",
+      "bytes": 82818
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Riptide-Rag-Systems/main/assets/readme/hero.png",
+      "local_path": "assets/project-media/Riptide-Rag-Systems/assets/readme/hero.png",
+      "bytes": 304529
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Riptide-Rag-Systems/main/assets/readme/security-flow.png",
+      "local_path": "assets/project-media/Riptide-Rag-Systems/assets/readme/security-flow.png",
+      "bytes": 146526
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Riptide-Rag-Systems/main/assets/readme/ui.png",
+      "local_path": "assets/project-media/Riptide-Rag-Systems/assets/readme/ui.png",
+      "bytes": 125447
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/processor_comparison_ps_o2.png",
+      "local_path": "assets/project-media/Silver-Qx-Finance/results/figures/processor_comparison_ps_o2.png",
+      "bytes": 78070
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/processor_d_top3_comparison.png",
+      "local_path": "assets/project-media/Silver-Qx-Finance/results/figures/processor_d_top3_comparison.png",
+      "bytes": 345117
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Ashwath-Raj/Silver-Qx-Finance/main/results/figures/processor_d_topology.png",
+      "local_path": "assets/project-media/Silver-Qx-Finance/results/figures/processor_d_topology.png",
+      "bytes": 71715
+    }
+  ]
+}
