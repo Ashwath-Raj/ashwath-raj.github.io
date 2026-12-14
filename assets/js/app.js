@@ -90,26 +90,86 @@
   }
 
   function homePage() {
-    const hero = `<section class="page-hero home-hero"><div class="container">
-      <div class="hero-topline"><span class="hero-kicker">Computer Science · Applied Research & Engineering</span><span class="availability">Portfolio · December 2026</span></div>
-      <div class="hero-grid"><div><p class="home-overline">ASHWATH RAJ MULAKALAPALLI · SRM UNIVERSITY–AP</p><h1 class="hero-title">Engineering<br><span class="accent">intelligent</span><br>systems.</h1>
-        <p class="hero-subtitle">I work across software engineering, applied AI, agent runtimes, Linux systems, retrieval engineering and quantum optimisation. I like building systems where the architecture, constraints and evidence matter as much as the model or interface.</p>
+    const calcFill = value => (((value - 9.0) / (10.0 - 9.0)) * 100).toFixed(0);
+    const hero = `<section class="page-hero home-hero home-hero-morph"><div class="container">
+      <div class="hero-topline"><span class="hero-kicker">Computer Science · Applied Research &amp; Engineering</span><span class="availability">Portfolio · December 2026</span></div>
+      <div class="hero-grid home-hero-grid"><div class="home-hero-copy"><p class="home-overline" data-morph-overline>ASHWATH RAJ MULAKALAPALLI · SRM UNIVERSITY–AP</p><h1 class="hero-title" data-morph-heading>Engineering<br><span class="accent">intelligent</span><br>systems.</h1>
+        <p class="hero-subtitle" data-morph-subtitle>I work across software engineering, applied AI, agent runtimes, Linux systems, retrieval engineering and quantum optimisation. I like building systems where the architecture, constraints and evidence matter as much as the model or interface.</p>
         <div class="hero-actions">${buttonLink("projects.html","Explore projects")}${buttonLink("experience.html","Experience",true)}${external(DATA.profile.links.github,"GitHub ↗","button text-button")}${buttonLink("assets/documents/Ashwath_Raj_Mulakalapalli_Resume.pdf","Download résumé",true)}</div>
         <div class="home-social-row">${external(DATA.profile.links.linkedin,"LinkedIn ↗")}${external(DATA.profile.links.github,"GitHub ↗")}${external(DATA.profile.links.leetcode,"LeetCode ↗")}${external(DATA.profile.links.x,"X ↗")}</div>
-      </div><aside class="hero-aside home-identity home-portrait-aside"><figure class="home-ascii-portrait"><img src="assets/portraits/ashwath-ascii-portrait.png" alt="Monochrome ASCII portrait of Ashwath Raj" fetchpriority="high"><figcaption>ASHWATH RAJ / ASCII PORTRAIT</figcaption></figure><strong>${esc(DATA.profile.shortName)}</strong><p>${esc(DATA.profile.title)}<br>${esc(DATA.profile.location)}</p><div class="identity-rule"></div><span class="identity-label">CURRENT FOCUS</span><p>Agentic systems<br>Retrieval & information systems<br>Linux and distributed software</p></aside></div>
+      </div><aside class="home-hero-visual" aria-label="ASCII portrait and profile summary">
+        <div class="header-art-region" id="header-art-region" data-ascii-source>
+          <img class="ascii-portrait-fallback" src="assets/cgpa-morph/cgpa-ascii-preview.svg" alt="ASCII character composition of Ashwath Raj" width="864" height="864" fetchpriority="high">
+        </div>
+        <div class="home-portrait-colophon" data-morph-colophon>
+          <div class="colophon-topline"><span>96 × 54 GLYPH MATRIX · SCROLL TO RECONSTRUCT RECORD</span></div>
+          <div class="colophon-meta">
+            <div><strong>${esc(DATA.profile.shortName)}</strong><p>${esc(DATA.profile.title)} · ${esc(DATA.profile.location)}</p></div>
+            <div><span class="identity-label">CURRENT FOCUS</span><p>Agentic systems · Retrieval &amp; information systems · Linux &amp; distributed software</p></div>
+          </div>
+        </div>
+      </aside></div>
     </div></section>`;
-    const metrics = `<div class="container"><div class="metrics">${metric("9.69","Current CGPA / 10")}${metric("400+","LeetCode problems")}${metric("5","LeetCode badges")}${metric("40+","Hackathon participations")}${metric("2","Internships")}${metric("₹52K","Combined competition prizes")}</div></div>`;
+    const metrics = `<div class="container"><div class="morph-corridor-bar" aria-hidden="true"><span class="morph-corridor-label">00 · ASCII PORTRAIT MATRIX</span><span class="morph-corridor-track"><i class="morph-corridor-progress" id="morph-corridor-progress"></i></span><span class="morph-corridor-state" id="morph-corridor-state">SCROLL → ACADEMIC RECORD</span></div><div class="metrics">${metric("9.69","Current CGPA / 10")}${metric("400+","LeetCode problems")}${metric("5","LeetCode badges")}${metric("40+","Hackathon participations")}${metric("2","Internships")}${metric("₹52K","Combined competition prizes")}</div></div>`;
     const index = [
-      {id:"featured-buildathon",label:"Featured milestone"},{id:"experience",label:"Approach"},{id:"featured-projects",label:"Selected work"},{id:"discover",label:"Explore"},{id:"milestones",label:"Other milestones"}
+      {id:"academic-cgpa",label:"Academic performance"},{id:"milestones",label:"Milestones"},{id:"experience",label:"Approach"},{id:"featured-projects",label:"Selected work"},{id:"discover",label:"Explore"}
     ];
+    const academicSection = `<section class="section-block home-academic-section" id="academic-cgpa" aria-labelledby="academic-cgpa-title">
+      <div class="section-heading"><span class="section-index">01</span><h2 id="academic-cgpa-title">Academic performance</h2></div>
+      <figure class="cgpa-morph-figure" id="cgpa-morph-target">
+        <div class="academic-chart-heading">
+          <div><span class="eyebrow">THREE-POINT ACADEMIC SNAPSHOT</span><h3>SRM University–AP · B.Tech Computer Science &amp; Engineering</h3></div>
+          <div class="academic-chart-legend"><span><i class="legend-dot sgpa"></i>Semester SGPA</span><span><i class="legend-dot cgpa"></i>Current CGPA</span></div>
+        </div>
+        <div class="cgpa-bar-graph" role="img" aria-label="Academic performance comparison on a ten-point scale from 9.0 to 10.0: Semester 1 SGPA 9.78, Semester 2 SGPA 9.61, and current cumulative CGPA 9.69.">
+          <div class="cgpa-bar-axis" aria-hidden="true"><span>9.0</span><span>9.5</span><span>10.0</span></div>
+          <div class="cgpa-bar-row">
+            <div class="cgpa-bar-label"><strong>SEMESTER 1</strong><small>SGPA · PREVIOUSLY LISTED</small></div>
+            <div class="cgpa-bar-track"><div class="cgpa-fill is-semester" data-bar-id="semester-1" data-value="9.78" style="width:${calcFill(9.78)}%"><strong class="cgpa-value">9.78</strong></div></div>
+          </div>
+          <div class="cgpa-bar-row">
+            <div class="cgpa-bar-label"><strong>SEMESTER 2</strong><small>SGPA · PREVIOUSLY LISTED</small></div>
+            <div class="cgpa-bar-track"><div class="cgpa-fill is-semester" data-bar-id="semester-2" data-value="9.61" style="width:${calcFill(9.61)}%"><strong class="cgpa-value">9.61</strong></div></div>
+          </div>
+          <div class="cgpa-bar-row">
+            <div class="cgpa-bar-label"><strong>CURRENT CGPA</strong><small>CUMULATIVE · USER-CONFIRMED</small></div>
+            <div class="cgpa-bar-track"><div class="cgpa-fill is-cumulative" data-bar-id="current-cgpa" data-value="9.69" style="width:${calcFill(9.69)}%"><strong class="cgpa-value">9.69</strong></div></div>
+          </div>
+          <div class="cgpa-bar-axis-foot"><span>Bar scale begins at 9.0</span><span>10-point scale · <a href="profile.html#semester">Full academic record →</a></span></div>
+        </div>
+        <figcaption>Semester 1 (9.78) and Semester 2 (9.61) values are previously listed SGPAs; the 9.69 cumulative CGPA is user-confirmed. Each bar represents an independent record across the 9.0–10.0 interval.</figcaption>
+      </figure>
+      <div class="milestone-dateline" id="milestones" aria-labelledby="milestones-dateline-heading">
+        <div class="milestone-dateline-head">
+          <span class="eyebrow" id="milestones-dateline-heading">SELECTED MILESTONES · CHRONOLOGY &amp; RECOGNITION</span>
+          <a class="milestone-dateline-more" href="achievements.html">Full record →</a>
+        </div>
+        <div class="milestone-dateline-list">
+          <article class="milestone-dateline-row">
+            <span class="milestone-date">FEATURED · 2026</span>
+            <div class="milestone-entry"><h3>Final 15 — DeepMind × Google Cloud Startup Buildathon India</h3><p>LARA — Lattice Agentic Runtime Accelerator · Selected among approximately 200 shortlisted teams; advanced to the in-person Chennai stage.</p></div>
+          </article>
+          <article class="milestone-dateline-row">
+            <span class="milestone-date">OCTOBER 2026</span>
+            <div class="milestone-entry"><h3>1st Place — Qiskit Fall Fest 2026 · Optimization Track</h3><p>Team Lead, Team Coughing Baby (SRM AP × VIT AP) · ₹50,000 team prize.</p></div>
+          </article>
+          <article class="milestone-dateline-row">
+            <span class="milestone-date">OCTOBER 2026</span>
+            <div class="milestone-entry"><h3>1st Place — QTalks 2026</h3><p>Individual presentation on quantum computing in defence logistics · ₹2,000 individual prize.</p></div>
+          </article>
+          <article class="milestone-dateline-row">
+            <span class="milestone-date">2025</span>
+            <div class="milestone-entry"><h3>ICML-ALGO 2025</h3><p>Co-author and presenter on machine-learning-driven predictive modelling and process optimisation in biogas systems.</p></div>
+          </article>
+        </div>
+        <p class="note milestone-dateline-note">This selection is ordered by prominence, with the DeepMind × Google Cloud Final 15 result featured first. Qiskit and QTalks remain separately identified with their prize amounts.</p>
+      </div>
+    </section>`;
     const content = `
-      <section class="featured-buildathon" id="featured-buildathon" aria-labelledby="featured-buildathon-title">
-        <div class="featured-buildathon-copy"><span class="eyebrow">FEATURED MILESTONE · DEEPMIND × GOOGLE CLOUD</span><h2 id="featured-buildathon-title">Final 15 <span>of 200</span></h2><p>DeepMind × Google Cloud Startup Buildathon India 2026 · Chennai in-person stage · LARA — Lattice Agentic Runtime Accelerator.</p><div class="hero-actions">${buttonLink("achievements.html#google-buildathon","Read the buildathon story")}${buttonLink("project-lara.html","Explore LARA",true)}</div></div>
-        <div class="featured-buildathon-mark"><span>FINAL</span><strong>15</strong><span>/ 200 TEAMS</span><i>2026</i></div>
-      </section>
-      ${section("01","A systems-first approach","experience",`<p class="page-intro">My work starts with the system around a feature: data, execution, permissions, state, observability and verification. I am interested in making intelligent software useful under real operational constraints.</p><p>That perspective runs through local-first runtimes, enterprise agent harnesses, retrieval security, Linux input systems, graph-backed intelligence and quantum optimisation.</p><div class="callout"><strong>Working principle.</strong> A model output is not a completed outcome. A useful system needs clear boundaries, traceable decisions, reliable execution and verification.</div>`)}
-      ${section("02","Selected engineering work","featured-projects",`<div class="project-grid">${DATA.projects.filter(p=>["rusted-ai","glyvex","riptide","silver-qx-finance"].includes(p.id)).map(projectCard).join("")}</div><p style="margin-top:18px"><a href="projects.html">Browse all eight principal projects and the additional-work index →</a></p>`)}
-      ${section("03","Explore the portfolio","discover",`<div class="directory-grid">
+      ${academicSection}
+      ${section("02","A systems-first approach","experience",`<p class="page-intro">My work starts with the system around a feature: data, execution, permissions, state, observability and verification. I am interested in making intelligent software useful under real operational constraints.</p><p>That perspective runs through local-first runtimes, enterprise agent harnesses, retrieval security, Linux input systems, graph-backed intelligence and quantum optimisation.</p><div class="callout"><strong>Working principle.</strong> A model output is not a completed outcome. A useful system needs clear boundaries, traceable decisions, reliable execution and verification.</div>`)}
+      ${section("03","Selected engineering work","featured-projects",`<div class="project-grid">${DATA.projects.filter(p=>["rusted-ai","glyvex","riptide","silver-qx-finance"].includes(p.id)).map(projectCard).join("")}</div><p style="margin-top:18px"><a href="projects.html">Browse all eight principal projects and the additional-work index →</a></p>`)}
+      ${section("04","Explore the portfolio","discover",`<div class="directory-grid">
         <article class="directory-card"><div class="card-topline"><span>01 / Career</span><span class="card-arrow">↗</span></div><h3><a href="experience.html">Experience</a></h3><p>AI Engineering at GYTWorkz and Program Development at RURO/GOPIKA, with detailed project stages and contributions.</p></article>
         <article class="directory-card"><div class="card-topline"><span>02 / Work</span><span class="card-arrow">↗</span></div><h3><a href="projects.html">Projects</a></h3><p>Eight principal engineering projects, individual case files, architecture and repository-linked visuals.</p></article>
         <article class="directory-card"><div class="card-topline"><span>03 / Research</span><span class="card-arrow">↗</span></div><h3><a href="research.html">Research</a></h3><p>ICML-ALGO research, Singularity Student Lab membership and Aanu Tattva quantum division.</p></article>
@@ -120,12 +180,6 @@
         <article class="directory-card"><div class="card-topline"><span>08 / Background</span><span class="card-arrow">↗</span></div><h3><a href="profile.html">Education & profile</a></h3><p>Academic record, a semester performance graph, credentials and external profiles.</p></article>
         <article class="directory-card"><div class="card-topline"><span>09 / Journal</span><span class="card-arrow">↗</span></div><h3><a href="journal.html">LinkedIn journal</a></h3><p>All source posts preserved with original text, attribution, metrics and context.</p></article>
       </div>`)}
-      ${section("04","Selected milestones","milestones",`<div class="timeline">
-        <div class="timeline-item"><span class="eyebrow">FEATURED · 2026</span><h3>Final 15 — DeepMind × Google Cloud Startup Buildathon India</h3><p>LARA — Lattice Agentic Runtime Accelerator · Selected among approximately 200 shortlisted teams; advanced to the in-person Chennai stage.</p></div>
-        <div class="timeline-item"><span class="eyebrow">OCTOBER 2026</span><h3>1st Place — Qiskit Fall Fest 2026 · Optimization Track</h3><p>Team Lead, Team Coughing Baby (SRM AP × VIT AP) · ₹50,000 team prize.</p></div>
-        <div class="timeline-item"><span class="eyebrow">OCTOBER 2026</span><h3>1st Place — QTalks 2026</h3><p>Individual presentation on quantum computing in defence logistics · ₹2,000 individual prize.</p></div>
-        <div class="timeline-item"><span class="eyebrow">2025</span><h3>ICML-ALGO 2025</h3><p>Co-author and presenter on machine-learning-driven predictive modelling and process optimisation in biogas systems.</p></div>
-      </div><p class="note">This selection is ordered by prominence, with the DeepMind × Google Cloud Final 15 result featured first. Qiskit and QTalks remain separately identified with their prize amounts.</p>`) }
     `;
     return `${hero}${metrics}<div class="container page-body">${localIndex(index)}<div class="content-main">${content}</div></div>`;
   }

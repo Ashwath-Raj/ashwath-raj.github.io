@@ -1,0 +1,99 @@
+{
+  "scrollTimeline": [
+    {
+      "from": 0.0,
+      "to": 0.1,
+      "phase": "hold-source"
+    },
+    {
+      "from": 0.1,
+      "to": 0.25,
+      "phase": "detach"
+    },
+    {
+      "from": 0.25,
+      "to": 0.45,
+      "phase": "disperse"
+    },
+    {
+      "from": 0.45,
+      "to": 0.6,
+      "phase": "travel"
+    },
+    {
+      "from": 0.6,
+      "to": 0.8,
+      "phase": "converge"
+    },
+    {
+      "from": 0.8,
+      "to": 0.95,
+      "phase": "reconstruct"
+    },
+    {
+      "from": 0.95,
+      "to": 1.0,
+      "phase": "settle"
+    }
+  ],
+  "sourcePlacement": {
+    "desktop": "header-art-region",
+    "mobile": "header-art-region",
+    "fit": "contain",
+    "preserveAspectRatio": true
+  },
+  "headerDirection": {
+    "portrait": "Use the ASCII portrait as a lively editorial element in the header, never as a static passport-style card.",
+    "headline": "The hero heading participates in the same scroll transition; preserve the semantic H1 while its glyphs fragment or are progressively clipped into the transition field.",
+    "scrollGutter": "The heading collapses into the scroll-driven transition corridor; do not draw particles inside the browser native scrollbar."
+  },
+  "milestones": {
+    "removeFeaturedMilestoneCard": true,
+    "retainDateLineBelowCgpa": true,
+    "dateSource": "Reuse the existing milestone date data; do not invent, rewrite, or delete dates."
+  },
+  "targetBinding": "Measure each .cgpa-fill DOM element and map particle.target.u/v into its bounding box; never hard-code viewport pixels.",
+  "academicScale": {
+    "min": 9.0,
+    "max": 10.0,
+    "barWidthFormula": "(value - min) / (max - min) * 100%"
+  },
+  "destinations": [
+    {
+      "id": "semester-1",
+      "label": "SEMESTER 1",
+      "subLabel": "SGPA \u00b7 PREVIOUSLY LISTED",
+      "value": 9.78,
+      "recordType": "SGPA",
+      "color": "#0b49b6"
+    },
+    {
+      "id": "semester-2",
+      "label": "SEMESTER 2",
+      "subLabel": "SGPA \u00b7 PREVIOUSLY LISTED",
+      "value": 9.61,
+      "recordType": "SGPA",
+      "color": "#0b49b6"
+    },
+    {
+      "id": "current-cgpa",
+      "label": "CURRENT CGPA",
+      "subLabel": "CUMULATIVE \u00b7 USER-CONFIRMED",
+      "value": 9.69,
+      "recordType": "CGPA",
+      "color": "#377b59"
+    }
+  ],
+  "palette": {
+    "paper": "#f8f8f6",
+    "ink": "#111111",
+    "muted": "#6c6c6c",
+    "track": "#e7e6e1",
+    "semester": "#0b49b6",
+    "cumulative": "#377b59"
+  },
+  "accessibility": {
+    "reducedMotion": "Render the final ASCII portrait and static semantic CGPA bars; disable particle movement and pinning.",
+    "canvasAria": "Decorative only; expose CGPA data as semantic HTML."
+  }
+}
